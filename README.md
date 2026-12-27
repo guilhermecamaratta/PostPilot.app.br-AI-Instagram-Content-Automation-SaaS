@@ -6,9 +6,9 @@
 
 **[Try the live app → postpilot.app.br](https://postpilot.app.br)** · [Explore the API workflow](#the-ai-workflow) · [Run the public edition locally](#run-locally)
 
-PostPilot is a **SaaS platform for AI-powered Instagram content automation**, from branded content creation to publishing through the **official Instagram API**. It combines **Google Gemini for editorial copy and image generation** with account integration, carousel publishing and performance insights.
+PostPilot is a **SaaS platform for AI-powered Instagram content automation**, from branded content creation to publishing through the **official Instagram API**. It uses **Google Gemini AI for editorial copy and image generation**, alongside account integration, carousel publishing and performance insights.
 
-**Independently developed by Guilherme Camaratta as a solo project**, covering product design, the content workflow, brand customization, frontend development and API orchestration.
+**Independently developed by Guilherme Camaratta as a solo, full-stack project**, covering product design, the content workflow, brand customization, **frontend and backend development**, and integrations with **Google Gemini AI and the official Instagram API**.
 
 ![PostPilot public edition](docs/postpilot-preview.jpg)
 
@@ -26,7 +26,9 @@ The live app is the hosted product. The source in this repository is a separatel
 
 ## The AI workflow
 
-The original product separates lightweight topic tasks, editorial writing and visual creation instead of assigning every task to a single model. Its pipeline includes Gemini Pro for copy, Flash for faster tasks and fallback, and Gemini image models for slide backgrounds.
+### Google Gemini AI
+
+Gemini powers the carousel generation pipeline: **Gemini Pro** develops editorial copy, **Gemini Flash** handles faster tasks and copy fallback, and **Gemini image models** generate slide backgrounds from visual prompts. Topic and brand preferences guide the output. Copy is returned as structured data, validated and kept separate from the background image so users can edit headlines and body text before exporting.
 
 This public edition adapts the core workflow to **direct Gemini REST calls**. It implements structured copy generation, a bounded fallback to a faster model on timeout or provider throttling, and background image generation. Topic suggestion, automated scheduling and the commercial application infrastructure are outside this edition.
 
@@ -53,6 +55,12 @@ flowchart LR
 ```
 
 The browser never receives an API key or an Instagram access token. Instagram adapters are library code, not public HTTP endpoints in this edition. The dashed step requires your own integration and hosting.
+
+### Backend development and API orchestration
+
+The solo development work includes **both the frontend and the backend**. The backend coordinates AI requests, validates inputs and model responses, manages timeouts and fallback behavior, and integrates with Instagram account authorization, token refresh, publishing containers and insights. The frontend handles brand preferences, slide editing, previews and export.
+
+The public edition exposes the reviewed local generation server and standalone Instagram adapters. Credentials and connected production services remain outside the repository.
 
 ## Run locally
 
@@ -116,7 +124,7 @@ React · TypeScript · Vite · Node.js · Zod · Google Gemini REST API · Insta
 
 ## Author
 
-**Guilherme Camaratta** — independently developed as a solo product project.
+**Guilherme Camaratta** — independently developed as a solo, full-stack product project, including frontend, backend and API integrations.
 
 [GitHub profile](https://github.com/guilhermecamaratta)
 
