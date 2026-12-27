@@ -1,12 +1,12 @@
 <p align="center"><img src="public/postpilot-logo.webp" alt="PostPilot" width="240" /></p>
 
-# PostPilot
+# PostPilot.app.br - AI-Powered Instagram Content Automation SaaS
 
-### From a single idea to a branded Instagram carousel.
+### Automate Instagram content creation and publishing with AI and the official Instagram API.
 
 **[Try the live app → postpilot.app.br](https://postpilot.app.br)** · [Explore the API workflow](#the-ai-workflow) · [Run the public edition locally](#run-locally)
 
-PostPilot is an AI content studio that turns a topic, an audience and a brand voice into an editable visual story. It combines **Google Gemini for editorial copy and image generation** with **the official Instagram API for account integration, carousel publishing and performance insights**.
+PostPilot is a **SaaS platform for AI-powered Instagram content automation**, from branded content creation to publishing through the **official Instagram API**. It combines **Google Gemini for editorial copy and image generation** with account integration, carousel publishing and performance insights.
 
 **Independently developed by Guilherme Camaratta as a solo project**, covering product design, the content workflow, brand customization, frontend development and API orchestration.
 

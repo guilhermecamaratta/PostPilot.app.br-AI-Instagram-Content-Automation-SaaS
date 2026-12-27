@@ -1,9 +1,9 @@
 {
-  "name": "postpilot-public",
+  "name": "postpilot.app.br-ai-instagram-content-automation-saas",
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Solo-developed AI carousel studio with Google Gemini and official Instagram API adapters.",
+  "description": "Solo-developed SaaS platform for AI-powered Instagram content creation and publishing using Google Gemini and the official Instagram API.",
   "engines": {
     "node": ">=22.12"
   },
@@ -34,6 +34,6 @@
   "homepage": "https://postpilot.app.br",
   "repository": {
     "type": "git",
-    "url": "https://github.com/guilhermecamaratta/postpilot.git"
+    "url": "https://github.com/guilhermecamaratta/PostPilot.app.br-AI-Instagram-Content-Automation-SaaS.git"
   }
 }

@@ -152,7 +152,7 @@ function App() {
         </a>
         <nav>
           <a
-            href="https://github.com/guilhermecamaratta/postpilot"
+            href="https://github.com/guilhermecamaratta/PostPilot.app.br-AI-Instagram-Content-Automation-SaaS"
             target="_blank"
             rel="noreferrer"
           >
@@ -173,8 +173,9 @@ function App() {
             <span>A carousel worth saving.</span>
           </h1>
           <p className="lede">
-            An AI content studio for turning a topic and a brand voice into a
-            visual story. Create, refine and export — one slide at a time.
+            An AI-powered Instagram content studio for turning a topic and a
+            brand voice into a visual story. Create, refine and export — one
+            slide at a time.
           </p>
           <p>
             <a
